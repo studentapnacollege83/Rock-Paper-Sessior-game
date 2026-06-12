@@ -1,0 +1,48 @@
+body{
+    background-color: black;
+    color: white;
+    font-family: Arial;
+}
+.head{
+    font-size: larger;
+    font-weight: bold;
+}
+.button{
+    background-color: black;
+    border: 3px solid white;
+    border-radius: 50%;
+    width: 90px;
+    height: 90px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+.move{
+    background-color:black;
+    height: 50px;
+}
+.result{
+    font-size: 25px;
+    font-weight: bold;
+    font-family: Arial;
+}
+.btn{
+    background-color: white;
+    font-size: 15px;
+    height: 40px;
+    border: none;
+    
+}
+
+.display{
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.auto{
+    background-color: white;
+    font-size: 15px;
+    height: 40px;
+    border: none;
+    
+}
